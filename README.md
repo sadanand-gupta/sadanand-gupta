@@ -8,6 +8,8 @@ I'm a Flutter and website developer in Chennai, India. I build Android and iOS a
 
 ## Mobile apps
 
+<a href="https://sadanandgupta.vercel.app/#apps"><img src="posters/apps.jpg" width="100%" alt="More Flutter apps: Caratcanvas.AI, ORO Connect and Tiybe Jewel"></a>
+
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.tectalikalign.star"><img src="cards/starr.png" width="32%" alt="STARR Board: Checklists, tickets and scorecards for teams"></a>
   <a href="https://play.google.com/store/apps/details?id=com.tectalik.caratcanvas"><img src="cards/caratcanvas.png" width="32%" alt="Caratcanvas.AI: AI jewellery design you can try on live"></a>
@@ -21,6 +23,8 @@ I'm a Flutter and website developer in Chennai, India. I build Android and iOS a
 </p>
 
 ## Websites, developed and live
+
+<a href="https://sadanandgupta.vercel.app/#websites"><img src="posters/websites.jpg" width="100%" alt="Live websites: Jobwala AI, Quantum Systems and Speedolive"></a>
 
 <p align="center">
   <a href="https://www.jobwala.io/"><img src="cards/jobwala.png" width="32%" alt="Jobwala AI: AI resumes, ATS score and mock interviews"></a>
