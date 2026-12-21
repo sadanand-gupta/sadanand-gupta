@@ -8,73 +8,25 @@ I'm a Flutter and website developer in Chennai, India. I build Android and iOS a
 
 ## Mobile apps
 
-<table>
-  <tr>
-    <td align="center" valign="top" width="300">
-      <br><a href="https://play.google.com/store/apps/details?id=com.tectalikalign.star"><img src="icons/starr.png" width="64" height="64" alt="STARR Board"></a><br><br>
-      <b>STARR Board</b><br>
-      Checklists, tickets and scorecards for enterprise teams<br><br>
-      <a href="https://play.google.com/store/apps/details?id=com.tectalikalign.star"><b>Google Play</b></a><br><br>
-    </td>
-    <td align="center" valign="top" width="300">
-      <br><a href="https://play.google.com/store/apps/details?id=com.tectalik.caratcanvas"><img src="icons/caratcanvas.png" width="64" height="64" alt="Caratcanvas.AI"></a><br><br>
-      <b>Caratcanvas.AI</b><br>
-      AI jewellery design you can try on live<br><br>
-      <a href="https://play.google.com/store/apps/details?id=com.tectalik.caratcanvas"><b>Google Play</b></a><br><br>
-    </td>
-    <td align="center" valign="top" width="300">
-      <br><a href="https://play.google.com/store/apps/details?id=com.tectalikalign.board"><img src="icons/fabinos.png" width="64" height="64" alt="Fabinos"></a><br><br>
-      <b>Fabinos</b><br>
-      Meetings, forums and tasks for family businesses<br><br>
-      <a href="https://play.google.com/store/apps/details?id=com.tectalikalign.board"><b>Google Play</b></a><br><br>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="300">
-      <br><a href="https://play.google.com/store/apps/details?id=com.jewelapplication.oro"><img src="icons/oro.png" width="64" height="64" alt="ORO Connect"></a><br><br>
-      <b>ORO Connect</b><br>
-      Catalogue and order tracking for jewellers<br><br>
-      <a href="https://play.google.com/store/apps/details?id=com.jewelapplication.oro"><b>Google Play</b></a><br><br>
-    </td>
-    <td align="center" valign="top" width="300">
-      <br><a href="https://play.google.com/store/apps/details?id=com.jewel.erpjewel"><img src="icons/tiybe.png" width="64" height="64" alt="Tiybe Jewel"></a><br><br>
-      <b>Tiybe Jewel</b><br>
-      Jewellery store, inventory and billing<br><br>
-      <a href="https://play.google.com/store/apps/details?id=com.jewel.erpjewel"><b>Google Play</b></a><br><br>
-    </td>
-    <td align="center" valign="top" width="300">
-      <br><img src="icons/vbj.png" width="64" height="64" alt="VBJ Kamadhenu"><br><br>
-      <b>VBJ Kamadhenu</b><br>
-      Jewellery ordering with live gold prices<br><br>
-      <a href="https://sadanandgupta.vercel.app/#apps"><b>See it on my portfolio</b></a><br><br>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.tectalikalign.star"><img src="cards/starr.png" width="32%" alt="STARR Board: Checklists, tickets and scorecards for teams"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.tectalik.caratcanvas"><img src="cards/caratcanvas.png" width="32%" alt="Caratcanvas.AI: AI jewellery design you can try on live"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.tectalikalign.board"><img src="cards/fabinos.png" width="32%" alt="Fabinos: Meetings, forums and tasks for family firms"></a>
+</p>
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.jewelapplication.oro"><img src="cards/oro.png" width="32%" alt="ORO Connect: Catalogue and order tracking for jewellers"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.jewel.erpjewel"><img src="cards/tiybe.png" width="32%" alt="Tiybe Jewel: Jewellery store, inventory and billing"></a>
+  <a href="https://sadanandgupta.vercel.app/#apps"><img src="cards/vbj.png" width="32%" alt="VBJ Kamadhenu: Jewellery orders with live gold prices"></a>
+</p>
 
 ## Websites, developed and live
 
-<table>
-  <tr>
-    <td align="center" valign="top" width="300">
-      <br><a href="https://www.jobwala.io/"><img src="icons/jobwala.png" width="64" height="64" alt="Jobwala AI"></a><br><br>
-      <b>Jobwala AI</b><br>
-      AI resume, ATS score and mock interviews<br><br>
-      <a href="https://www.jobwala.io/"><b>jobwala.io</b></a><br><br>
-    </td>
-    <td align="center" valign="top" width="300">
-      <br><a href="https://quantumsystems.store/"><img src="icons/quantum.png" width="64" height="64" alt="Quantum Systems"></a><br><br>
-      <b>Quantum Systems</b><br>
-      Laptop service center in Chennai<br><br>
-      <a href="https://quantumsystems.store/"><b>quantumsystems.store</b></a><br><br>
-    </td>
-    <td align="center" valign="top" width="300">
-      <br><a href="https://speedolive.in/"><img src="icons/speedolive.png" width="64" height="64" alt="Speedolive"></a><br><br>
-      <b>Speedolive</b><br>
-      Web and app development company<br><br>
-      <a href="https://speedolive.in/"><b>speedolive.in</b></a><br><br>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://www.jobwala.io/"><img src="cards/jobwala.png" width="32%" alt="Jobwala AI: AI resumes, ATS score and mock interviews"></a>
+  <a href="https://quantumsystems.store/"><img src="cards/quantum.png" width="32%" alt="Quantum Systems: Laptop service center in Chennai"></a>
+  <a href="https://speedolive.in/"><img src="cards/speedolive.png" width="32%" alt="Speedolive: Web and app development company"></a>
+</p>
 
 [See more on my portfolio](https://sadanandgupta.vercel.app/)
 
